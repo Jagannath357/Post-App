@@ -1,0 +1,60 @@
+*{
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+body{
+  background: linear-gradient(135deg, #c0ffda, #88c0d1);
+}
+.theme-background{
+  background: linear-gradient(to top right, #6c6a6a, #4b4a4a, #373535);
+}
+.hero-container{
+  background-image: url('./assets/images/hero3.jpg');
+  background-position: center;
+  background-size: cover;
+  background-repeat: no-repeat;
+}
+.mobile-nav-container {
+  /* z-index: 500; */
+  background-color: #81eeca;
+  color: black;
+  text-align: center;
+  position: fixed;
+  top: 10px;
+  right: 10px;
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  justify-content: flex-start;
+  gap: 30px;
+  height: 90vh;
+  width: 80vw;
+  padding: 20px;
+  border-radius: 10px;
+}
+.nav-container {
+  z-index: 500;
+  /* background-color: #35663a; */
+  text-align: center;
+  
+  display: flex;
+  flex-direction: row;
+  align-items: flex-start;
+  justify-content: flex-start;
+  gap: 30px;
+  color: white;
+  /* padding: 20px;
+  border-radius: 10px; */
+}
+
+.nav-child {
+  align-self: stretch;
+}
+
+.mobile-profile-menu{
+  width: 16rem;
+  position: fixed;
+  top: 65px;
+  left: 0%;
+}
